@@ -1,0 +1,157 @@
+{
+ "news": [
+  {
+   "id": "1057c9e4",
+   "topic": "madrid vs alavés",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "68a14068",
+   "topic": "thứ hạng của man utd gặp brentford",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "ff58d18f",
+   "topic": "皇家馬德里 對 艾拉維斯",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "9e073a67",
+   "topic": "klasemen manchester united f.c. vs brentford",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "4fb31600",
+   "topic": "愛爾達",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "4206611e",
+   "topic": "塔利班",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "9752043c",
+   "topic": "國泰",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "b660f1e7",
+   "topic": "台北市長選戰結果出爐!這2個行政區最挺沈伯洋 蔣萬安靠4區領先8萬票",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "df7fb69e",
+   "topic": "吳宗憲沈玉琳互拱從政 蔡康永不看開票等結果",
+   "sources": [
+    "Yahoo 娛樂"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "4de86e68",
+   "topic": "快訊/今晨8.8°C! 吹8級強風",
+   "sources": [
+    "ETtoday"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "e658b6bf",
+   "topic": "女生「1穿搭」讓他起反應!八年級男尷尬求問 網秒懂:別越界就好",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：男生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 3.54,
+   "light": "none"
+  },
+  {
+   "id": "9e233210",
+   "topic": "真的?有這麼容易嗎? (#01J)",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 2.7,
+   "light": "none"
+  },
+  {
+   "id": "ef46d94b",
+   "topic": "男生最招架不住哪種穿搭? Dcard男尷尬求救無袖上衣讓他起反應,6種心動穿搭掀討論",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 2.16,
+   "light": "none"
+  },
+  {
+   "id": "eafa1c85",
+   "topic": "健走鞋也變成時尚流行趨勢!2026女生健走鞋推薦日常穿搭好看又好走路的鞋子哪裡買?鎖定這些品牌",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 2.1,
+   "light": "none"
+  },
+  {
+   "id": "313b74fe",
+   "topic": "不再建構理想生活:2026年冬季必收的五大趨勢",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 2.0,
+   "light": "none"
+  },
+  {
+   "id": "b16dda1c",
+   "topic": "去日本除了UNIQLO還能買什麼?8個台灣沒有的服飾品牌推薦,從平價女裝到戶外機能服都有",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 1.875,
+   "light": "none"
+  }
+ ]
+}
