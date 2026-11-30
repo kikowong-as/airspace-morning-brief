@@ -1,0 +1,160 @@
+{
+ "news": [
+  {
+   "id": "ae01352e",
+   "topic": "鈴木誠也",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "42f8cb41",
+   "topic": "warriors vs clippers",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "4675e683",
+   "topic": "游盈隆",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "61a3d6e0",
+   "topic": "國王 對 灰狼",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "e4e7ee51",
+   "topic": "低軌衛星概念股",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "1ab13226",
+   "topic": "台美工作簽證費用相差達千倍 教育部強調台灣友善留才",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.725,
+   "light": "none"
+  },
+  {
+   "id": "f1be3592",
+   "topic": "00918 配息",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "ae969d63",
+   "topic": "普發2萬元有變數?張惇涵曝3考量:尚未滿10天期限",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.59,
+   "light": "none"
+  },
+  {
+   "id": "95b5cc39",
+   "topic": "華通",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "ebbd8976",
+   "topic": "議員全壘打!林國漳勝選宜蘭縣長攜韓瑩謝票 承擔責任讓縣政大步向前",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "313b74fe",
+   "topic": "不再建構理想生活:2026年冬季必收的五大趨勢",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品",
+    "Google 新聞：穿搭"
+   ],
+   "score": 3.6,
+   "light": "none"
+  },
+  {
+   "id": "b16dda1c",
+   "topic": "去日本除了UNIQLO還能買什麼?8個台灣沒有的服飾品牌推薦,從平價女裝到戶外機能服都有",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.28,
+   "light": "none"
+  },
+  {
+   "id": "db1acc93",
+   "topic": "45歲宋慧喬減齡穿搭!3球鞋示範:NB暴走神鞋、小白鞋是它",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "e658b6bf",
+   "topic": "女生「1穿搭」讓他起反應!八年級男尷尬求問 網秒懂:別越界就好",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 2.0,
+   "light": "none"
+  },
+  {
+   "id": "27e3a69c",
+   "topic": "GU 透膚上衣 Threads 爆紅!290 元神級內搭掀穿搭熱潮!",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "ef46d94b",
+   "topic": "男生最招架不住哪種穿搭? Dcard男尷尬求救無袖上衣讓他起反應,6種心動穿搭掀討論",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 1.75,
+   "light": "none"
+  }
+ ]
+}
