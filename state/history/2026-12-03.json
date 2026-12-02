@@ -1,0 +1,161 @@
+{
+ "news": [
+  {
+   "id": "9222e43d",
+   "topic": "我們的藍調時光",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "9f399ec3",
+   "topic": "高鐵票",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.425,
+   "light": "none"
+  },
+  {
+   "id": "979eb073",
+   "topic": "夜 盤",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.35,
+   "light": "none"
+  },
+  {
+   "id": "854af043",
+   "topic": "曾雅妮曝低潮淚崩!昆凌夫妻應援 霸氣喊「當然想」拼下屆奧運",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.3,
+   "light": "none"
+  },
+  {
+   "id": "b12767f3",
+   "topic": "高鐵訂票",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.275,
+   "light": "none"
+  },
+  {
+   "id": "dbbfbff6",
+   "topic": "「W!nky」舞跳一半不明物體噴飛 超糗瞬間靠神隊友救場",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.25,
+   "light": "none"
+  },
+  {
+   "id": "715183ca",
+   "topic": "好搭檔2",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.2,
+   "light": "none"
+  },
+  {
+   "id": "69cc8c80",
+   "topic": "白冰冰率隊跨海追憶劉家昌 揭「白曉燕事件」救命恩情",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.2,
+   "light": "none"
+  },
+  {
+   "id": "11fecd7d",
+   "topic": "王瑞霞連7天連線ICU喚醒鐵粉 秀場驚魂!玻璃杯險砸太陽穴",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.15,
+   "light": "none"
+  },
+  {
+   "id": "1ac4499d",
+   "topic": "50 嵐 漲 價",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.125,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "6a8abf6b",
+   "topic": "解鎖2026秋冬最潮「耳機穿搭術」!從街頭Y2K到歐美高級感,JBL耳罩式耳機受封潮人OOTD最時髦配件",
+   "sources": [
+    "Google 新聞：潮流單品",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.85,
+   "light": "none"
+  },
+  {
+   "id": "3174137c",
+   "topic": "薄底鞋穿搭推薦買之前記住「這3點」才不會踩雷!配長裙和西裝都百搭的好穿薄底運動球鞋哪裡買?",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.55,
+   "light": "none"
+  },
+  {
+   "id": "beac4bf4",
+   "topic": "2026情侶穿搭推薦|IG網紅CP低調放閃都這樣穿!7個情侶裝配搭技巧",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.55,
+   "light": "none"
+  },
+  {
+   "id": "f8f7fcc1",
+   "topic": "英國王室成員誰最能駕馭格紋穿搭?凱特王妃和夏綠蒂母女裝最優雅黛安娜王妃造型道現在依然經典",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.4,
+   "light": "none"
+  },
+  {
+   "id": "eafa1c85",
+   "topic": "健走鞋也變成時尚流行趨勢!2026女生健走鞋推薦日常穿搭好看又好走路的鞋子哪裡買?鎖定這些品牌",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 1.35,
+   "light": "none"
+  },
+  {
+   "id": "a4536068",
+   "topic": "40歲石原聰美減齡穿搭18套,這幾招小隻女160照樣穿出逆天大長腿",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.3,
+   "light": "none"
+  }
+ ]
+}
