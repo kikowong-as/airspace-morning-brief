@@ -1,0 +1,160 @@
+{
+ "news": [
+  {
+   "id": "cc0be25c",
+   "topic": "陳美霞",
+   "sources": [
+    "Google Trends",
+    "Yahoo 生活"
+   ],
+   "score": 2.752,
+   "light": "none"
+  },
+  {
+   "id": "b6f88ad4",
+   "topic": "megaspeed",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "53173229",
+   "topic": "好 市 多 黑 五 12 4",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "c769077f",
+   "topic": "新光 人壽",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "c1f6f87b",
+   "topic": "crwd",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "271b0a84",
+   "topic": "南鯤鯓代天府",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "d321d193",
+   "topic": "700 萬 遮陽 傘",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "94462f7b",
+   "topic": "黃仁勳遭民主黨議員「當眾洗臉」!川普秒發文力挺嗆:趕快放人",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "1060c35a",
+   "topic": "《悲傷熱帶》影評:暴力美學拍好拍滿的血色純情寓言",
+   "sources": [
+    "Yahoo 娛樂"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "853e8f9c",
+   "topic": "孫淑媚姊突發腦溢血昏迷!邱議瑩喊「我處理」反挨轟...已悄刪留言",
+   "sources": [
+    "ETtoday"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "eda13b13",
+   "topic": "韓國女生的高級感從何而來?向韓國博主 Jinju 學「靜奢風」穿搭,5 件單品穿出「韓系小姐姐風」",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品",
+    "Google 新聞：穿搭"
+   ],
+   "score": 4.725,
+   "light": "none"
+  },
+  {
+   "id": "1f25e73f",
+   "topic": "紅色不只留給耶誕節、跨年,5種紅色穿搭提案,從全身紅到日常點綴都時髦",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 3.0,
+   "light": "none"
+  },
+  {
+   "id": "3174137c",
+   "topic": "薄底鞋穿搭推薦買之前記住「這3點」才不會踩雷!配長裙和西裝都百搭的好穿薄底運動球鞋哪裡買?",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.45,
+   "light": "none"
+  },
+  {
+   "id": "b16dda1c",
+   "topic": "去日本除了UNIQLO還能買什麼?8個台灣沒有的服飾品牌推薦,從平價女裝到戶外機能服都有",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 2.325,
+   "light": "none"
+  },
+  {
+   "id": "27e3a69c",
+   "topic": "GU 透膚上衣 Threads 爆紅!290 元神級內搭掀穿搭熱潮!",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 2.175,
+   "light": "none"
+  },
+  {
+   "id": "f43d75b8",
+   "topic": "北海道購物不只狸小路!札幌市中心10大逛街景點推薦,從札幌車站到PARCO,最大Mont-Bell在這間百貨",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 1.875,
+   "light": "none"
+  }
+ ]
+}
