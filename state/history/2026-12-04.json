@@ -1,18 +1,29 @@
 {
  "news": [
   {
-   "id": "cc0be25c",
-   "topic": "陳美霞",
+   "id": "7c6d8b36",
+   "topic": "黃小琥",
    "sources": [
+    "ETtoday",
     "Google Trends",
-    "Yahoo 生活"
+    "Yahoo 娛樂"
    ],
-   "score": 2.752,
+   "score": 3.375,
    "light": "none"
   },
   {
-   "id": "b6f88ad4",
-   "topic": "megaspeed",
+   "id": "22813219",
+   "topic": "《五月天5525昨日重現》全球首輪 12/15台北大巨蛋限定登台獻唱40分鐘12/6拓元開賣",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 2.4,
+   "light": "none"
+  },
+  {
+   "id": "dbf10633",
+   "topic": "蔡依林演唱會",
    "sources": [
     "Google Trends"
    ],
@@ -20,8 +31,8 @@
    "light": "none"
   },
   {
-   "id": "53173229",
-   "topic": "好 市 多 黑 五 12 4",
+   "id": "b44841fa",
+   "topic": "京 元 電",
    "sources": [
     "Google Trends"
    ],
@@ -29,8 +40,8 @@
    "light": "none"
   },
   {
-   "id": "c769077f",
-   "topic": "新光 人壽",
+   "id": "b6772d08",
+   "topic": "浪花男子",
    "sources": [
     "Google Trends"
    ],
@@ -38,8 +49,17 @@
    "light": "none"
   },
   {
-   "id": "c1f6f87b",
-   "topic": "crwd",
+   "id": "bc1916a6",
+   "topic": "旺 宏",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "7695518e",
+   "topic": "高雄演唱會",
    "sources": [
     "Google Trends"
    ],
@@ -47,8 +67,8 @@
    "light": "none"
   },
   {
-   "id": "271b0a84",
-   "topic": "南鯤鯓代天府",
+   "id": "351bb09a",
+   "topic": "台中空汙",
    "sources": [
     "Google Trends"
    ],
@@ -56,37 +76,20 @@
    "light": "none"
   },
   {
-   "id": "d321d193",
-   "topic": "700 萬 遮陽 傘",
+   "id": "ba05f35f",
+   "topic": "都幾月了還這麼熱! 超級聖嬰發威 周日恐破12月高溫紀錄",
    "sources": [
-    "Google Trends"
-   ],
-   "score": 1.575,
-   "light": "none"
-  },
-  {
-   "id": "94462f7b",
-   "topic": "黃仁勳遭民主黨議員「當眾洗臉」!川普秒發文力挺嗆:趕快放人",
-   "sources": [
+    "Yahoo 生活",
     "Yahoo 頭條"
    ],
-   "score": 1.5,
+   "score": 1.65,
    "light": "none"
   },
   {
-   "id": "1060c35a",
-   "topic": "《悲傷熱帶》影評:暴力美學拍好拍滿的血色純情寓言",
+   "id": "a4e961d7",
+   "topic": "未來五年大學將從AI賦能走向AI原生 東海、清大等16校共享AI課程資源、互免學分費",
    "sources": [
-    "Yahoo 娛樂"
-   ],
-   "score": 1.5,
-   "light": "none"
-  },
-  {
-   "id": "853e8f9c",
-   "topic": "孫淑媚姊突發腦溢血昏迷!邱議瑩喊「我處理」反挨轟...已悄刪留言",
-   "sources": [
-    "ETtoday"
+    "Yahoo 頭條"
    ],
    "score": 1.5,
    "light": "none"
@@ -102,7 +105,7 @@
     "Google 新聞：潮流單品",
     "Google 新聞：穿搭"
    ],
-   "score": 4.725,
+   "score": 4.875,
    "light": "none"
   },
   {
@@ -116,34 +119,24 @@
    "light": "none"
   },
   {
-   "id": "3174137c",
-   "topic": "薄底鞋穿搭推薦買之前記住「這3點」才不會踩雷!配長裙和西裝都百搭的好穿薄底運動球鞋哪裡買?",
+   "id": "002793dd",
+   "topic": "凱特王妃變了?平時愛穿的棕色牛仔褲穿搭改成這種寬褲!英國王室也在用的「漸進式穿搭法」值得一學",
    "sources": [
     "Google 新聞：女生穿搭",
     "Google 新聞：服裝流行",
     "Google 新聞：穿搭"
    ],
-   "score": 2.45,
+   "score": 2.85,
    "light": "none"
   },
   {
-   "id": "b16dda1c",
-   "topic": "去日本除了UNIQLO還能買什麼?8個台灣沒有的服飾品牌推薦,從平價女裝到戶外機能服都有",
+   "id": "adbcb202",
+   "topic": "百日謊言|金裕貞5套顯瘦私服穿搭 粉色甜美溫柔 黑色帥氣高級",
    "sources": [
     "Google 新聞：女生穿搭",
-    "Google 新聞：服裝流行"
+    "Google 新聞：穿搭"
    ],
-   "score": 2.325,
-   "light": "none"
-  },
-  {
-   "id": "27e3a69c",
-   "topic": "GU 透膚上衣 Threads 爆紅!290 元神級內搭掀穿搭熱潮!",
-   "sources": [
-    "Google 新聞：女生穿搭",
-    "Google 新聞：男生穿搭"
-   ],
-   "score": 2.175,
+   "score": 2.25,
    "light": "none"
   },
   {
@@ -153,7 +146,17 @@
     "Google 新聞：服裝流行",
     "Google 新聞：潮流單品"
    ],
-   "score": 1.875,
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "a4536068",
+   "topic": "40歲石原聰美減齡穿搭18套,這幾招小隻女160照樣穿出逆天大長腿",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.68,
    "light": "none"
   }
  ]
