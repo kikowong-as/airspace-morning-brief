@@ -1,0 +1,161 @@
+{
+ "news": [
+  {
+   "id": "340a3c21",
+   "topic": "張凌赫",
+   "sources": [
+    "Google Trends",
+    "Yahoo 頭條"
+   ],
+   "score": 3.15,
+   "light": "none"
+  },
+  {
+   "id": "b561c910",
+   "topic": "冰球樂團演唱會",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "2a9cacb8",
+   "topic": "竹聯幫",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "6405e96f",
+   "topic": "朴載範驚喜抵達高雄!港邊跑步畫面曝光 粉絲敲碗與LNGSHOT同台",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "bac734b4",
+   "topic": "發票9 10月",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "f5fc2abb",
+   "topic": "台中市民野餐日",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "968f295f",
+   "topic": "pistons vs celtics",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "667b827a",
+   "topic": "彰化國際移民日表揚模範新住民 異國美食、文化體驗12/13齊聚延平公園",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.65,
+   "light": "none"
+  },
+  {
+   "id": "12efd4d6",
+   "topic": "台鐵新市-永康電車線脫落 今晨4點恢復雙向行車",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.59,
+   "light": "none"
+  },
+  {
+   "id": "39954066",
+   "topic": "白沙屯媽祖路線",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "eda13b13",
+   "topic": "韓國女生的高級感從何而來?向韓國博主 Jinju 學「靜奢風」穿搭,5 件單品穿出「韓系小姐姐風」",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 3.24,
+   "light": "none"
+  },
+  {
+   "id": "6155a59b",
+   "topic": "Ateez崔傘是誰?AAA紅毯怎麼穿?10套IG私服穿搭統整|2026AAA",
+   "sources": [
+    "Google 新聞：男生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.85,
+   "light": "none"
+  },
+  {
+   "id": "adbcb202",
+   "topic": "百日謊言|金裕貞5套顯瘦私服穿搭 粉色甜美溫柔 黑色帥氣高級",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.175,
+   "light": "none"
+  },
+  {
+   "id": "47917751",
+   "topic": "放下名牌包改穿瑜伽服:從歐美女星日常穿搭,看為什麼「有時間運動」才是現在的高級感?",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "f43d75b8",
+   "topic": "北海道購物不只狸小路!札幌市中心10大逛街景點推薦,從札幌車站到PARCO,最大Mont-Bell在這間百貨",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "a4536068",
+   "topic": "40歲石原聰美減齡穿搭18套,這幾招小隻女160照樣穿出逆天大長腿",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.875,
+   "light": "none"
+  }
+ ]
+}
