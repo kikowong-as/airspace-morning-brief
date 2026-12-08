@@ -1,0 +1,161 @@
+{
+ "news": [
+  {
+   "id": "ab4bdf93",
+   "topic": "6669",
+   "sources": [
+    "Google Trends",
+    "Yahoo 頭條"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "ba2fa54b",
+   "topic": "抗議",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "e63da552",
+   "topic": "00757",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "31465802",
+   "topic": "rdj",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "9e4e22b3",
+   "topic": "3026",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "27e02d4d",
+   "topic": "南非又有小動作!線上海關申報表列「中國台灣」 外交部抗議:絕不接受矮化",
+   "sources": [
+    "ETtoday",
+    "Yahoo 頭條"
+   ],
+   "score": 1.725,
+   "light": "none"
+  },
+  {
+   "id": "40717c7c",
+   "topic": "3653",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "5161f69e",
+   "topic": "NONO入獄仍留憲憲家族群組!吳宗憲坦言斷聯:有點自慚形穢",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.65,
+   "light": "none"
+  },
+  {
+   "id": "0a8fd3e9",
+   "topic": "1476",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "8f53cf32",
+   "topic": "桃園可負擔住宅編920萬顧問預算!議員質疑先宣傳後研究 市府回應了",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "eda13b13",
+   "topic": "韓國女生的高級感從何而來?向韓國博主 Jinju 學「靜奢風」穿搭,5 件單品穿出「韓系小姐姐風」",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 2.4,
+   "light": "none"
+  },
+  {
+   "id": "d19b24e8",
+   "topic": "Netflix《百日謊言》大結局讓觀眾哭慘!金裕貞演技大爆發,盤點從童星變氣質女神的私服穿搭",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.4,
+   "light": "none"
+  },
+  {
+   "id": "6365b475",
+   "topic": "42歲唐嫣減齡穿搭靠「球鞋」!6公式:這系列舒華私服也愛穿",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.325,
+   "light": "none"
+  },
+  {
+   "id": "903975fc",
+   "topic": "球衣也能這樣穿?名人球衣穿搭來了",
+   "sources": [
+    "Google 新聞：潮流單品",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "1ab3c232",
+   "topic": "不用綁鞋帶的鞋子品牌有哪些?一拉就緊!穿脫快又不容易鬆開的好穿運動鞋推薦",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 1.875,
+   "light": "none"
+  },
+  {
+   "id": "f8da5e00",
+   "topic": "金宣虎高允貞AAA紅毯造型太登對!曾因花絮照失真引起爭議,盤點過往被大讚的西裝穿搭",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.725,
+   "light": "none"
+  }
+ ]
+}
