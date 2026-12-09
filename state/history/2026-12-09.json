@@ -1,0 +1,160 @@
+{
+ "news": [
+  {
+   "id": "b1902825",
+   "topic": "磊 晶",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "c3a07591",
+   "topic": "pwc",
+   "sources": [
+    "ETtoday",
+    "Google Trends"
+   ],
+   "score": 2.138,
+   "light": "none"
+  },
+  {
+   "id": "0e195aeb",
+   "topic": "陳揮文",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "8c83fe7b",
+   "topic": "洋基",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "c0eaad1e",
+   "topic": "迪倫·哈珀",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "85b88573",
+   "topic": "劈腿2女戰摩鐵/李博翔稱已分手 王欣晨反嗆:我怎麼不知道?",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.875,
+   "light": "none"
+  },
+  {
+   "id": "b381c94d",
+   "topic": "郭忠祐",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "74301ce3",
+   "topic": "沈玉琳高鐵站遭陌生伯狂聊10分鐘 疑遇到失散親友結局超展開",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "c4e022bf",
+   "topic": "華人廚師紐約遭攻擊亡⋯《甜蜜蜜》30年前就拍過 張曼玉認屍名場面再被翻出",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.725,
+   "light": "none"
+  },
+  {
+   "id": "668a7d02",
+   "topic": "wtt",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "227225f7",
+   "topic": "《愛情怎麼翻譯?》高允貞戲外更時髦!「清冷系」私服穿搭靠這7件基本單品,穿出質感氛圍",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 2.55,
+   "light": "none"
+  },
+  {
+   "id": "fdbf57c2",
+   "topic": "NBA 最會穿的球星不只有 SGA!盤點 Jalen Green 8 套場外穿搭",
+   "sources": [
+    "Google 新聞：潮流單品",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 2.325,
+   "light": "none"
+  },
+  {
+   "id": "a3ddb380",
+   "topic": "35歲輕熟女穿搭怎麼選?《此刻的生活》古力娜扎16招示範起有感",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "65f3ce07",
+   "topic": "因為《時尚戰爭》而認識金秀美,「不費力就很時髦」的穿搭值得我們參考",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.25,
+   "light": "red"
+  },
+  {
+   "id": "da17c950",
+   "topic": "49歲金賢珠減齡穿搭:《百日謊言》角色討論激增,5西裝穿搭「這樣做」-10歲",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.175,
+   "light": "none"
+  },
+  {
+   "id": "903975fc",
+   "topic": "球衣也能這樣穿?名人球衣穿搭來了",
+   "sources": [
+    "Google 新聞：潮流單品",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.16,
+   "light": "none"
+  }
+ ]
+}
