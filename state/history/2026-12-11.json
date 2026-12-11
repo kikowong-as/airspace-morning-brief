@@ -1,0 +1,160 @@
+{
+ "news": [
+  {
+   "id": "d82e79a5",
+   "topic": "秦昊",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "6883c7ea",
+   "topic": "劇迷",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "b864f740",
+   "topic": "孔劉",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "5db6eaed",
+   "topic": "南韓",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "0c3dd4a2",
+   "topic": "新北耶誕城演唱會",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "6f9c2d58",
+   "topic": "花蓮驗票結果",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "37dc4518",
+   "topic": "特教師遭攻擊請公傷假受阻 全教產籲重視身心壓力",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.65,
+   "light": "none"
+  },
+  {
+   "id": "52d60531",
+   "topic": "獨家/停車場變困車場!TIMES繳費機當機 全台爆災情",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.59,
+   "light": "none"
+  },
+  {
+   "id": "ffa734fe",
+   "topic": "欣 興 電子",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "786d8fbb",
+   "topic": "黃敏惠揭牌北園國中「LIFE-嘉園」圖書館 市府挹注近1100萬打造校園新亮點",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "5fd1eace",
+   "topic": "千禧年美式校園風回來了!從Netflix《青春共體》看2000年代少女穿搭,Revolve更推同款舞隊套裝",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.9,
+   "light": "none"
+  },
+  {
+   "id": "3f9b844b",
+   "topic": "年末派對怎麼穿?掌握金色穿搭趨勢,讓你成為全場最耀眼的存在",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.82,
+   "light": "none"
+  },
+  {
+   "id": "65f3ce07",
+   "topic": "因為《時尚戰爭》而認識金秀美,「不費力就很時髦」的穿搭值得我們參考",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.325,
+   "light": "red"
+  },
+  {
+   "id": "a3ddb380",
+   "topic": "35歲輕熟女穿搭怎麼選?《此刻的生活》古力娜扎16招示範起有感",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.1,
+   "light": "none"
+  },
+  {
+   "id": "1c292ac1",
+   "topic": "為什麼男生看不懂女生穿搭的老爹鞋?",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 1.875,
+   "light": "none"
+  },
+  {
+   "id": "da17c950",
+   "topic": "49歲金賢珠減齡穿搭:《百日謊言》角色討論激增,5西裝穿搭「這樣做」-10歲",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.875,
+   "light": "none"
+  }
+ ]
+}
