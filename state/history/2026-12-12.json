@@ -1,0 +1,161 @@
+{
+ "news": [
+  {
+   "id": "95518ddc",
+   "topic": "油價",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "e9ed98fa",
+   "topic": "王彩樺",
+   "sources": [
+    "Google Trends",
+    "Yahoo 娛樂"
+   ],
+   "score": 2.138,
+   "light": "none"
+  },
+  {
+   "id": "af586275",
+   "topic": "紐約",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "92330388",
+   "topic": "王金平",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "d56ac018",
+   "topic": "田馥甄當領隊5度攻蛋!「Ella、Selina坐台下參團」 吐槽:我連聖誕樹都不如",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "85cf9c9d",
+   "topic": "bwf",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "36d2b943",
+   "topic": "田馥甄小巨蛋開團!「S.H.E姐妹情藏洋蔥」 Selina、Ella暖喊:哪裡都一起去",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.875,
+   "light": "none"
+  },
+  {
+   "id": "747e51ae",
+   "topic": "美國協防台灣",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "62117ece",
+   "topic": "屏東市12/27阿猴媽祖遶境 白沙屯媽祖也來了",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.65,
+   "light": "none"
+  },
+  {
+   "id": "18a67d09",
+   "topic": "議員稱國小數位診斷系統停擺41天 台北教育局4點說明:資安考量預防性下線",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "5fd1eace",
+   "topic": "千禧年美式校園風回來了!從Netflix《青春共體》看2000年代少女穿搭,Revolve更推同款舞隊套裝",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.9,
+   "light": "none"
+  },
+  {
+   "id": "683c0b92",
+   "topic": "日本、韓國女生都在穿「葡萄紫」成秋冬新趨勢",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "d88c05d9",
+   "topic": "35歲輕熟女穿搭怎麼選?《此刻的生活》古力娜扎16招示範超有感",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.16,
+   "light": "none"
+  },
+  {
+   "id": "3f9b844b",
+   "topic": "年末派對怎麼穿?掌握金色穿搭趨勢,讓你成為全場最耀眼的存在",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "fdbf57c2",
+   "topic": "NBA 最會穿的球星不只有 SGA!盤點 Jalen Green 8 套場外穿搭",
+   "sources": [
+    "Google 新聞：潮流單品",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "4faa8049",
+   "topic": "2027羽絨外套流行趨勢!從Y2K短版到搶眼正紅色,這5款羽絨外套將成為冬季穿搭主角",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.95,
+   "light": "none"
+  }
+ ]
+}
