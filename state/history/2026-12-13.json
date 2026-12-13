@@ -1,0 +1,157 @@
+{
+ "news": [
+  {
+   "id": "2cb78d85",
+   "topic": "河正宇",
+   "sources": [
+    "Google Trends",
+    "Yahoo 娛樂"
+   ],
+   "score": 2.7,
+   "light": "none"
+  },
+  {
+   "id": "2d3f4bea",
+   "topic": "套牢股票",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "ad4c06fd",
+   "topic": "台日交流賽",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "abf47429",
+   "topic": "蘇偉譯",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "60106d1f",
+   "topic": "籃 籃",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "bb5d0ee4",
+   "topic": "加班",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "b41ba6e2",
+   "topic": "余茂春",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "410873cf",
+   "topic": "以行動支持身障就業 竹市「城市築夢同樂祭」圓滿落幕",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "41aad98f",
+   "topic": "67歲徐乃麟牽4歲外孫出遊 網友驚呆:說是父子也合理",
+   "sources": [
+    "Yahoo 娛樂"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "cc8d5a54",
+   "topic": "完全沒與賴清德討論入閣! 沈伯洋:深耕台北是重要的",
+   "sources": [
+    "ETtoday"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "65f3ce07",
+   "topic": "因為《時尚戰爭》而認識金秀美,「不費力就很時髦」的穿搭值得我們參考",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.175,
+   "light": "red"
+  },
+  {
+   "id": "d88c05d9",
+   "topic": "35歲輕熟女穿搭怎麼選?《此刻的生活》古力娜扎16招示範超有感",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.16,
+   "light": "none"
+  },
+  {
+   "id": "7cbba625",
+   "topic": "2026年度Google熱搜10大穿搭關鍵字榜單!彎刀褲、老錢風到《愛情怎麼翻譯?》造型都上榜",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "5fd1eace",
+   "topic": "千禧年美式校園風回來了!從Netflix《青春共體》看2000年代少女穿搭,Revolve更推同款舞隊套裝",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "b53268fd",
+   "topic": "UNIQLO買這些就對了⚡️2026腿長神褲、C系列居然藏著這些好物、TOP 5推薦",
+   "sources": [
+    "YouTube：男生穿搭",
+    "YouTube：穿搭"
+   ],
+   "score": 1.74,
+   "light": "none"
+  },
+  {
+   "id": "c5d5b9bd",
+   "topic": "aespa Karina 類似款長靴 NET 千元有找!Threads 網友實穿心得曝光!",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 1.575,
+   "light": "none"
+  }
+ ]
+}
