@@ -1,0 +1,157 @@
+{
+ "news": [
+  {
+   "id": "a960e4d2",
+   "topic": "詳細說明今日台股開高走低收漲213點的盤勢變化與台積電表現",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "0cbf436f",
+   "topic": "00981a 配息",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "06774509",
+   "topic": "熊敦瀚",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "939b8b25",
+   "topic": "霍華德 盧 特 尼克",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "9d5a62b1",
+   "topic": "洛杉磯道奇",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "7325e52b",
+   "topic": "凌濤",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "1997b53a",
+   "topic": "消費券",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "e80ce9a3",
+   "topic": "南市教育局爭取中央補助汰換無障礙交通車 建構通學支持網守護特教生學習",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "51ae13d5",
+   "topic": "(影)日本2026年度漢字「嵐」狂吸4.5萬票 二宮和也神預言成真",
+   "sources": [
+    "Yahoo 娛樂"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "229a2c31",
+   "topic": "166萬元換新無障礙交通車! 台南安慶國小升級輪椅接送服務",
+   "sources": [
+    "ETtoday"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "c1509be0",
+   "topic": "2026秋冬必備4款寬褲!從日本女生穿搭靈感打造街頭率性",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.325,
+   "light": "none"
+  },
+  {
+   "id": "5fd1eace",
+   "topic": "千禧年美式校園風回來了!從Netflix《青春共體》看2000年代少女穿搭,Revolve更推同款舞隊套裝",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 2.28,
+   "light": "none"
+  },
+  {
+   "id": "683c0b92",
+   "topic": "日本、韓國女生都在穿「葡萄紫」成秋冬新趨勢",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 2.1,
+   "light": "none"
+  },
+  {
+   "id": "d88c05d9",
+   "topic": "35歲輕熟女穿搭怎麼選?《此刻的生活》古力娜扎16招示範超有感",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.75,
+   "light": "none"
+  },
+  {
+   "id": "875dce9c",
+   "topic": "英國王室成員誰最愛格紋穿搭?凱特王妃連三年聖誕節都用它和夏綠蒂搭母女裝黛安娜王妃造型到現在依然經典",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.725,
+   "light": "none"
+  },
+  {
+   "id": "e887be2c",
+   "topic": "本來嫌棄不是刺繡,木村拓哉一穿又想買了?Supreme 全新 Box Logo 帽 T 掀起討論!",
+   "sources": [
+    "Google 新聞：潮流單品",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 1.65,
+   "light": "none"
+  }
+ ]
+}
