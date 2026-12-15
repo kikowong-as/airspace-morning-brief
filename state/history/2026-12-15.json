@@ -1,0 +1,156 @@
+{
+ "news": [
+  {
+   "id": "21ac45b3",
+   "topic": "高雄",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "9f190715",
+   "topic": "指數型基金",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "25f4ceae",
+   "topic": "五月天演唱會",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "54fe03a5",
+   "topic": "紐約地鐵華裔廚師命案最新畫面與檢方起訴主嫌的相關進展",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "red"
+  },
+  {
+   "id": "763b237a",
+   "topic": "臺灣",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "66fbdd1e",
+   "topic": "停 水",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "239ee61e",
+   "topic": "高雄砍人",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "98f7f601",
+   "topic": "從媽祖信仰到糖業記憶 北港1911巨型公共藝術揭幕",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "55a51119",
+   "topic": "熱狗遭控歌詞抄襲朱德庸 「未看過作品」出庭不認罪",
+   "sources": [
+    "Yahoo 娛樂"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "c37cc9bf",
+   "topic": "lululemon把台北地標穿上身!「TAIPEI 2026」限定印花 跑者DIY專屬衣",
+   "sources": [
+    "ETtoday"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "629d1259",
+   "topic": "#DefiningNewIcons CHANEL 斜紋軟呢、YSL 教練外套,哪些單品定義了2026 年的時尚潮流?",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 2.4,
+   "light": "none"
+  },
+  {
+   "id": "5fd1eace",
+   "topic": "千禧年美式校園風回來了!從Netflix《青春共體》看2000年代少女穿搭,Revolve更推同款舞隊套裝",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 2.34,
+   "light": "none"
+  },
+  {
+   "id": "b53268fd",
+   "topic": "UNIQLO買這些就對了⚡️2026腿長神褲、C系列居然藏著這些好物、TOP 5推薦",
+   "sources": [
+    "YouTube：男生穿搭",
+    "YouTube：穿搭"
+   ],
+   "score": 1.98,
+   "light": "none"
+  },
+  {
+   "id": "e887be2c",
+   "topic": "本來嫌棄不是刺繡,木村拓哉一穿又想買了?Supreme 全新 Box Logo 帽 T 掀起討論!",
+   "sources": [
+    "Google 新聞：潮流單品",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 1.62,
+   "light": "none"
+  },
+  {
+   "id": "cd2d67a2",
+   "topic": "《此刻的生活》俞飛鴻55歲減齡穿搭太美!關鍵6單品:顯瘦寬褲這樣穿",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "25beb801",
+   "topic": "日本、韓國女生都在穿「葡萄紫」成秋冬新趨勢,6種搭配公式穿出低調高級感|造咖懂穿",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 1.55,
+   "light": "none"
+  }
+ ]
+}
