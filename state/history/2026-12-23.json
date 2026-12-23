@@ -1,0 +1,162 @@
+{
+ "news": [
+  {
+   "id": "a60f8861",
+   "topic": "普發一萬來了!行政院..規畫明年1/20上網登記 1/26開始領",
+   "sources": [
+    "ETtoday",
+    "Yahoo 頭條"
+   ],
+   "score": 3.0,
+   "light": "none"
+  },
+  {
+   "id": "2dacb11c",
+   "topic": "宥勝昔爆離婚配偶欄空白!合作廠商揭揭兩人私下互動 仍喊林慈惠「老婆」",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 2.325,
+   "light": "none"
+  },
+  {
+   "id": "e498429a",
+   "topic": "海峽兩岸關係協會",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "red"
+  },
+  {
+   "id": "c309823e",
+   "topic": "6285",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "4f425181",
+   "topic": "膽固醇",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "e7a40b13",
+   "topic": "智邦",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "b0a01548",
+   "topic": "理科太太與前夫離婚5年再交鋒!遭冒用個資繳費108萬 拒和解、求法官重判",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.875,
+   "light": "none"
+  },
+  {
+   "id": "0bbfbb95",
+   "topic": "浩鼎",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "49dcdb49",
+   "topic": "中華資安",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "de059707",
+   "topic": "「U型高塔」高空停擺4天內卡2次! 園方:設施全面檢修暫停開放",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.65,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "e309b7f9",
+   "topic": "年末聚會穿搭沒靈感?針織衫、長大衣等8套穿出微正式質感,不用刻意盛裝也能穿出高級感",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.85,
+   "light": "none"
+  },
+  {
+   "id": "bf35c507",
+   "topic": "BESTie神曲逆行爆紅!多惠「姊姊系穿搭」登頂 私服5招氣質、性感兼具",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "8c4c7c0e",
+   "topic": "為什麼大家改穿漁夫鞋?穿搭百搭又不用露腳趾的透氣涼鞋首選!排水性好下大雨也不怕好看品牌推薦",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 2.2,
+   "light": "none"
+  },
+  {
+   "id": "9283c319",
+   "topic": "趨勢觀察:盤點 6 種「AI 新富族」穿搭要素,從面料選擇、視覺配件到男士香氛一次看!",
+   "sources": [
+    "Google 新聞：男生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.16,
+   "light": "none"
+  },
+  {
+   "id": "8200960f",
+   "topic": "UNIQLO : C第二波新品爆話題款!日本潮人搶穿「多口袋連帽外套」,搭上2027都會機能風趨勢 - Marie Claire 美麗佳人",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "c75d8ef1",
+   "topic": "50歲觀月亞里沙減齡穿搭比例太好!8頭身技巧、珍珠×牛仔超時髦",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.8,
+   "light": "none"
+  }
+ ]
+}
