@@ -1,0 +1,163 @@
+{
+ "news": [
+  {
+   "id": "a63424c9",
+   "topic": "李四川",
+   "sources": [
+    "Google Trends",
+    "Yahoo 頭條"
+   ],
+   "score": 3.45,
+   "light": "none"
+  },
+  {
+   "id": "872d97bb",
+   "topic": "呂誌翼",
+   "sources": [
+    "ETtoday",
+    "Google Trends"
+   ],
+   "score": 2.662,
+   "light": "none"
+  },
+  {
+   "id": "691bb7df",
+   "topic": "台南味跨年 善化慶安宮敲鐘祈福送羊年紀念金幣",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 2.4,
+   "light": "none"
+  },
+  {
+   "id": "d4a971ba",
+   "topic": "嘉義市長",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "d44bdaf0",
+   "topic": "nike",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "16dd3c90",
+   "topic": "狄鶯",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "93027f60",
+   "topic": "議長選舉",
+   "sources": [
+    "Google Trends",
+    "Yahoo 頭條"
+   ],
+   "score": 1.912,
+   "light": "red"
+  },
+  {
+   "id": "0f370433",
+   "topic": "南港lalaport",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "0ae3eff8",
+   "topic": "高雄房市買氣回溫、房價修正 新興區最強",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.59,
+   "light": "none"
+  },
+  {
+   "id": "edda6cfe",
+   "topic": "台中國際會展中心",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "8c4c7c0e",
+   "topic": "為什麼大家改穿漁夫鞋?穿搭百搭又不用露腳趾的透氣涼鞋首選!排水性好下大雨也不怕好看品牌推薦",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 2.85,
+   "light": "none"
+  },
+  {
+   "id": "a91646f4",
+   "topic": "穿搭選項越多不一定越幸福!認識心理學「豐富悖論」來場年末斷捨離",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 2.775,
+   "light": "none"
+  },
+  {
+   "id": "ec362d3c",
+   "topic": "聖誕節、跨年、尾牙怎麼穿?2026年末7款超模也愛穿派對洋裝推薦,從經典小黑裙到金色洋裝都時髦",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.55,
+   "light": "none"
+  },
+  {
+   "id": "bf35c507",
+   "topic": "BESTie神曲逆行爆紅!多惠「姊姊系穿搭」登頂 私服5招氣質、性感兼具",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.175,
+   "light": "none"
+  },
+  {
+   "id": "0de95e6f",
+   "topic": "週末冷到10度以下!「防潑水絎縫外套」在台灣比羽絨外套更合適,冬天這樣穿搭舒適不顯老",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.175,
+   "light": "none"
+  },
+  {
+   "id": "a7220d38",
+   "topic": "72歲林青霞厚底鞋穿搭太減齡!棕色分趾鞋是「這球鞋聯名」",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.725,
+   "light": "none"
+  }
+ ]
+}
