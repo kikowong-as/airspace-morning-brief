@@ -1,0 +1,155 @@
+{
+ "news": [
+  {
+   "id": "6685b14c",
+   "topic": "福原 愛",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "a82cd88e",
+   "topic": "vj·埃奇庫姆",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "e856abea",
+   "topic": "灰狼 對 雷霆",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "b4ca3aa0",
+   "topic": "才說朝演員發展!NewJeans Minji爆「轉投新東家」 公司說話了",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "1ef56d23",
+   "topic": "大 樂 透 開獎",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "fbce850d",
+   "topic": "奧美",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "433a09c3",
+   "topic": "張以理",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "4446bad0",
+   "topic": "三星 galaxy 系列",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "e1c83123",
+   "topic": "綠陳欣正副議長跑票遭嗆黨紀處分! 鄭文婷噴基隆黨部:選舉時有給協助?",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "red"
+  },
+  {
+   "id": "f8a034c5",
+   "topic": "獨/賴瑞隆上任首日垃圾車疑闖禍!廚餘灑路面 害2機車雷殘4人傷",
+   "sources": [
+    "ETtoday"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "ec362d3c",
+   "topic": "聖誕節、跨年、尾牙怎麼穿?2026年末7款超模也愛穿派對洋裝推薦,從經典小黑裙到金色洋裝都時髦",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.34,
+   "light": "none"
+  },
+  {
+   "id": "e309b7f9",
+   "topic": "年末聚會穿搭沒靈感?針織衫、長大衣等8套穿出微正式質感,不用刻意盛裝也能穿出高級感",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.1,
+   "light": "none"
+  },
+  {
+   "id": "a91646f4",
+   "topic": "穿搭選項越多不一定越幸福!認識心理學「豐富悖論」來場年末斷捨離",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 1.85,
+   "light": "none"
+  },
+  {
+   "id": "3e593530",
+   "topic": "凱特王妃連三年聖誕節都穿「它」!英國王室成員為何都愛格紋穿搭?黛安娜王妃造型到現在依然經典",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "7565fedf",
+   "topic": "《GTA 6》玩家迷上搞穿搭!不聊任務攻略反而架設專屬網站,教你衣服哪裡買、怎麼搭!",
+   "sources": [
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "3388e72f",
+   "topic": "男生衣櫃裡該都不能少了它!秋冬必備的 8 款華夫格上衣推薦!",
+   "sources": [
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ]
+}
