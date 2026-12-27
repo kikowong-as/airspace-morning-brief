@@ -1,0 +1,159 @@
+{
+ "news": [
+  {
+   "id": "77a98f80",
+   "topic": "魔術 對 暴龍",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "9225e9ea",
+   "topic": "股息",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "74078962",
+   "topic": "散戶",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "7f5631b3",
+   "topic": "生肖",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "9a09c992",
+   "topic": "去年才來台發展!男優Pierre Yan驚傳墜樓亡 享年38歲",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.875,
+   "light": "red"
+  },
+  {
+   "id": "bcb56bdd",
+   "topic": "籃網 對 鵜鶘",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "220058c7",
+   "topic": "台鐵出軌連夜搶修 今晨7班次停駛!恢復通車時間曝",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.725,
+   "light": "none"
+  },
+  {
+   "id": "39df1d92",
+   "topic": "每股盈餘",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "6e5b4024",
+   "topic": "20縣市防10度低溫 吳德榮:明天白天起回溫",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.59,
+   "light": "none"
+  },
+  {
+   "id": "722eb4aa",
+   "topic": "สภาพอากาศ",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "98e9d6f6",
+   "topic": "愛買日雜卻看不懂內容?日本女性雜誌常見單字&流行用語懶人包",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "a91646f4",
+   "topic": "穿搭選項越多不一定越幸福!認識心理學「豐富悖論」來場年末斷捨離",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 2.22,
+   "light": "none"
+  },
+  {
+   "id": "ec362d3c",
+   "topic": "聖誕節、跨年、尾牙怎麼穿?2026年末7款超模也愛穿派對洋裝推薦,從經典小黑裙到金色洋裝都時髦",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "a7220d38",
+   "topic": "72歲林青霞厚底鞋穿搭太減齡!棕色分趾鞋是「這球鞋聯名」",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "3e7d268e",
+   "topic": "7大韓妞愛用人氣品牌推薦 EMIS、STAND OIL不用飛出國都能買",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "b1569fce",
+   "topic": "56歲鍾麗緹凍齡穿搭公開 拆解6個必備單品 寬褲+同色系拉長比例",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.8,
+   "light": "none"
+  }
+ ]
+}
