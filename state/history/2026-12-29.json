@@ -1,0 +1,155 @@
+{
+ "news": [
+  {
+   "id": "f656ce6c",
+   "topic": "劉方慈",
+   "sources": [
+    "Google Trends",
+    "Yahoo 娛樂"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "09f248e8",
+   "topic": "川普稱台灣為中國一部分並指台製晶片為中國製造,國民黨要求賴清德與林佳龍說明的最新消息",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "red"
+  },
+  {
+   "id": "c096e888",
+   "topic": "德文·布克",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "2ff27e01",
+   "topic": "celtics vs cavaliers",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "063b2eb4",
+   "topic": "玖壹壹爆心結?傳健志妻Mia造型報價高惹議 混血兒娛樂駁斥",
+   "sources": [
+    "Yahoo 娛樂",
+    "Yahoo 頭條"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "6efe788b",
+   "topic": "併購",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "2c47a9e4",
+   "topic": "佩頓·普里查德",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "6b8e882b",
+   "topic": "大谷翔平",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "d4dadcbf",
+   "topic": "《文心墨戲:中國文人畫五百年》:中國藝術史研究歷久彌新的經典",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "038cf1f9",
+   "topic": "庫明加倒下!前勇士大物轉戰灰狼亮眼 卻傳右肩重傷缺陣3至4週",
+   "sources": [
+    "ETtoday"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "98e9d6f6",
+   "topic": "愛買日雜卻看不懂內容?日本女性雜誌常見單字&流行用語懶人包",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "640ea651",
+   "topic": "50歲男人4穿4不穿!別再穿亮面寬大羽絨衣顯老10歲,免買名牌也能穿出清爽體面感",
+   "sources": [
+    "YouTube：男生穿搭",
+    "YouTube：穿搭"
+   ],
+   "score": 1.98,
+   "light": "none"
+  },
+  {
+   "id": "6c135c75",
+   "topic": "EDIKTED強勢登台 Z世代重寫時尚規則",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 1.725,
+   "light": "none"
+  },
+  {
+   "id": "41eb039b",
+   "topic": "HELLY HANSEN 全新冬季形象登場!王一博演繹展現冬季機能穿搭魅力!",
+   "sources": [
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "a5d83ecf",
+   "topic": "解析2027春夏時尚趨勢:在AI盛行的時代,時尚圈為何重新擁抱身體與性感?",
+   "sources": [
+    "Google 新聞：服裝流行"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "19c570d0",
+   "topic": "SATUR首度進駐台北微風廣場 柔軟針織與復古老帽齊聚 零時差網羅首爾潮流單品",
+   "sources": [
+    "Google 新聞：潮流單品"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ]
+}
