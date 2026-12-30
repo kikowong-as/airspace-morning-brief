@@ -1,0 +1,157 @@
+{
+ "news": [
+  {
+   "id": "c0f56737",
+   "topic": "楊雅筑",
+   "sources": [
+    "Google Trends",
+    "Yahoo 娛樂"
+   ],
+   "score": 2.7,
+   "light": "none"
+  },
+  {
+   "id": "890759f2",
+   "topic": "請告訴我川普拒簽美國晶片管制法案以及其相關言論的最新消息。",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "c1af44fd",
+   "topic": "3704",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "25530d05",
+   "topic": "中美晶",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.912,
+   "light": "none"
+  },
+  {
+   "id": "49dcdb49",
+   "topic": "中華資安",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "b123751f",
+   "topic": "戰鬥機",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "19fc9a01",
+   "topic": "普發1萬郵局臨櫃2/22可領! 明年4營運新規劃",
+   "sources": [
+    "Yahoo 生活",
+    "Yahoo 頭條"
+   ],
+   "score": 1.65,
+   "light": "none"
+  },
+  {
+   "id": "8f839428",
+   "topic": "波若威",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "b3b05ee3",
+   "topic": "台北刑事辯護律師",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "643ccdae",
+   "topic": "林玉書33歲離世!破億銀飾千金背景曝 從小遭同儕排擠",
+   "sources": [
+    "Yahoo 娛樂"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "c82f36b1",
+   "topic": "2026 年度 10 大男裝外套潮流|從 Jacob Elordi 的鮮紅短褸、A$AP Rocky 的 CHANEL 造型,到黃仁勳的招牌皮褸!",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：潮流單品"
+   ],
+   "score": 2.025,
+   "light": "none"
+  },
+  {
+   "id": "ec335357",
+   "topic": "Rosé白洋裝穿搭美像AI!同款穿搭解析,這雙小紅鞋、外套話題度高",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "07e4d074",
+   "topic": "2026秋冬「短風衣」5款推薦!宋慧喬、IVE Liz都穿上 時髦又有好比例",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "3e593530",
+   "topic": "凱特王妃連三年聖誕節都穿「它」!英國王室成員為何都愛格紋穿搭?黛安娜王妃造型到現在依然經典",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "b1569fce",
+   "topic": "56歲鍾麗緹凍齡穿搭公開 拆解6個必備單品 寬褲+同色系拉長比例",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.725,
+   "light": "none"
+  },
+  {
+   "id": "7565fedf",
+   "topic": "《GTA 6》玩家迷上搞穿搭!不聊任務攻略反而架設專屬網站,教你衣服哪裡買、怎麼搭!",
+   "sources": [
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ]
+}
