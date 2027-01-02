@@ -1,0 +1,159 @@
+{
+ "news": [
+  {
+   "id": "f4853bf7",
+   "topic": "朴寶英",
+   "sources": [
+    "Google Trends",
+    "Yahoo 娛樂"
+   ],
+   "score": 3.337,
+   "light": "none"
+  },
+  {
+   "id": "199c8637",
+   "topic": "傅子純",
+   "sources": [
+    "ETtoday",
+    "Google Trends",
+    "Yahoo 娛樂"
+   ],
+   "score": 3.225,
+   "light": "none"
+  },
+  {
+   "id": "df8a2bd3",
+   "topic": "爵士 對 塞爾提克",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "43326df4",
+   "topic": "台南",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 2.137,
+   "light": "none"
+  },
+  {
+   "id": "e45118af",
+   "topic": "章孝嚴",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.8,
+   "light": "none"
+  },
+  {
+   "id": "b4754fd3",
+   "topic": "高盛",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.688,
+   "light": "none"
+  },
+  {
+   "id": "d4aaa111",
+   "topic": "箱根駅伝",
+   "sources": [
+    "Google Trends"
+   ],
+   "score": 1.575,
+   "light": "none"
+  },
+  {
+   "id": "8d1dbc8e",
+   "topic": "美以空襲「伊朗權力核心」!穆吉塔巴掩體、副總統住所接連傳遇襲",
+   "sources": [
+    "Yahoo 頭條"
+   ],
+   "score": 1.5,
+   "light": "red"
+  },
+  {
+   "id": "46d673c7",
+   "topic": "A-Lin跨年氛圍冷急喊「台北加油」!網曬台東場對比笑:這一屆好難帶",
+   "sources": [
+    "Yahoo 娛樂"
+   ],
+   "score": 1.5,
+   "light": "none"
+  },
+  {
+   "id": "4e30c3de",
+   "topic": "台中跨年主持人「快嘴唸贊助」影片瘋傳 釣出本尊喊:說不過去啦",
+   "sources": [
+    "ETtoday"
+   ],
+   "score": 1.5,
+   "light": "none"
+  }
+ ],
+ "style": [
+  {
+   "id": "e939a81c",
+   "topic": "發熱衣推薦 10 大品牌!UNIQLO、GU、NET⋯必買款一次看,加碼挑選技巧、常見問題全攻略!",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：男生穿搭"
+   ],
+   "score": 2.325,
+   "light": "none"
+  },
+  {
+   "id": "c75d8ef1",
+   "topic": "50歲觀月亞里沙減齡穿搭比例太好!8頭身技巧、珍珠×牛仔超時髦",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 2.25,
+   "light": "none"
+  },
+  {
+   "id": "ccc3c738",
+   "topic": "終於看到正常的男性穿搭了(bushi) (cr:林世一 ) #萬萬沒想到 #搞笑 #穿搭 #帥哥 #漸變毛衣",
+   "sources": [
+    "YouTube：男生穿搭",
+    "YouTube：穿搭"
+   ],
+   "score": 1.98,
+   "light": "none"
+  },
+  {
+   "id": "e1b5e1a5",
+   "topic": "中長裙配針織開襟衫怎麼穿?盤點 2026-2027 秋冬 5 大時髦「千金感」穿搭公式",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：服裝流行"
+   ],
+   "score": 1.95,
+   "light": "none"
+  },
+  {
+   "id": "ee281564",
+   "topic": "《Emily in Paris》女主角1-6季名牌穿搭回顧!從上班、約會到度假Lily Collins「極繁主義」造型每套都超有心思",
+   "sources": [
+    "Google 新聞：女生穿搭",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.875,
+   "light": "none"
+  },
+  {
+   "id": "7c268e6f",
+   "topic": "直筒牛仔褲回歸!2027春夏學超模這樣穿最時髦",
+   "sources": [
+    "Google 新聞：服裝流行",
+    "Google 新聞：穿搭"
+   ],
+   "score": 1.575,
+   "light": "none"
+  }
+ ]
+}
